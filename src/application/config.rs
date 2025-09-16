@@ -1,7 +1,7 @@
 use core::panic;
 use std::{net::SocketAddr};
 
-use crate::{application::config, infrastructure::database::{DatabaseOptions, PostgresOptions}};
+use crate::infrastructure::database::{DatabaseOptions, PostgresOptions};
 
 #[derive(Debug, Clone)]
 pub struct Config {
